@@ -1,0 +1,43 @@
+{
+  "id": "bookbinding-material-process-brief",
+  "title": "Bookbinding Adhesives: Match the Brief to the Finished Book",
+  "date": "2026-12-03T09:00:00+04:00",
+  "status": "draft",
+  "category": "Industry insight",
+  "excerpt": "The binding format, paper, cover and production route belong in the same conversation when discussing a bookbinding adhesive.",
+  "path": "/insights/bookbinding-material-process-brief/",
+  "external": false,
+  "image": "/assets/articles/bookbinding-material-process-brief.webp",
+  "imageAlt": "Unprinted ivory book pages beside a charcoal book cover and grey board on a pale grey work surface",
+  "sourceProject": "napco adhesive Articles",
+  "body": [
+    {
+      "heading": "Describe the finished format",
+      "paragraphs": [
+        "A paperback catalogue and a hardback book create different starting points for an adhesive discussion. Begin with the finished format and identify the particular bond under consideration, whether it involves the pages, cover or another component.",
+        "Include a sample or drawing that shows how the components come together. State what the finished book needs to do in use, and distinguish the requirements of each bond rather than treating the whole book as a single adhesive application."
+      ]
+    },
+    {
+      "heading": "Bring the actual materials",
+      "paragraphs": [
+        "Paper, cover stock and board describe broad material groups. Record the exact materials proposed for the job, including surface coatings, printing and any finish at the bonding area. These details give the technical discussion a more useful basis than a material name alone.",
+        "Keep representative samples with the job brief. If a stock or finish changes, bring that change back into the assessment. A previous material approval should not be assumed to cover a different paper, cover or construction."
+      ]
+    },
+    {
+      "heading": "Connect the bond to the production route",
+      "paragraphs": [
+        "Adhesive selection also involves the equipment and application method. Describe the binding route and the sequence of operations, including how the assembly will be handled after bonding. Share the intended production conditions with the technical team.",
+        "Confirm the proposed adhesive and its documented processing requirements for that combination of materials and equipment. Agree representative trials and acceptance criteria before production; a finished sample should be assessed against the job requirements rather than appearance alone."
+      ]
+    },
+    {
+      "heading": "Keep one agreed job record",
+      "paragraphs": [
+        "A useful record brings together the finished format, material references, application method and agreed evaluation. It gives the printer, binder and adhesive supplier a common brief when preparing a job or reviewing a change.",
+        "NAPCO’s adhesive applications include bookbinding. Bring the book construction, actual materials and production route when discussing your requirement with NAPCO. Confirm the proposed system for the specific job before committing it to production."
+      ]
+    }
+  ]
+}
