@@ -1,0 +1,43 @@
+{
+  "id": "textile-bonding-fabric-finish-brief",
+  "title": "Textile Bonding: Describe the Fabric, Finish and Use",
+  "date": "2026-12-05T09:00:00+04:00",
+  "status": "draft",
+  "category": "Application insight",
+  "excerpt": "A textile-bonding brief should connect the actual fabric and finish with the handling, care and use of the finished item.",
+  "path": "/insights/textile-bonding-fabric-finish-brief/",
+  "external": false,
+  "image": "/assets/articles/textile-bonding-fabric-finish-brief.webp",
+  "imageAlt": "Charcoal woven fabric and pale grey knit folded on a grey surface with a red textile in the background",
+  "sourceProject": "napco adhesive Articles",
+  "body": [
+    {
+      "heading": "Identify the fabric at the bonded interface",
+      "paragraphs": [
+        "A fabric description should go beyond its colour and appearance. Fibre composition, construction and the face being joined help define a textile-bonding discussion. Bring representative samples of each material, including any backing that will meet the adhesive.",
+        "A woven outer fabric and a knitted lining are different parts of an assembly. Describe where they overlap, which surfaces meet and what the joined area needs to do. Keep the material supplier and grade linked to each sample."
+      ]
+    },
+    {
+      "heading": "Make finishes and changes visible",
+      "paragraphs": [
+        "Record coatings, treatments and other finishes applied to the bonding face. A textile that looks similar can present a different surface after finishing. Share available supplier information with the technical team rather than assuming that appearance establishes compatibility.",
+        "Treat a change in fabric grade, backing or finish as a change to the application brief. Keep revised samples separate and identifiable. An earlier assessment should remain linked to the exact materials and construction that were evaluated."
+      ]
+    },
+    {
+      "heading": "Explain the finished item and its care",
+      "paragraphs": [
+        "Describe how the bonded area will be handled and used in the finished item. Flexing, the desired feel and appearance, and intended care conditions belong in the discussion. Define the required assessment with the relevant technical specialists before choosing a system.",
+        "The manufacturing route also needs to be understood alongside the textile. Share the intended application method and equipment context, and check compatibility with the proposed materials. Processing requirements should follow the assessment and approved technical documentation."
+      ]
+    },
+    {
+      "heading": "Keep the trial connected to the brief",
+      "paragraphs": [
+        "Use representative materials and keep a clear record of the construction, process context and observations. Agree how the finished assembly will be assessed for its intended use. This gives the team a common basis for comparing a revision with the earlier work.",
+        "NAPCO’s industrial coverage includes sports and fashion applications. Share the actual textile samples, finishes and finished-item requirements with NAPCO to begin an application-specific discussion. A broad adhesive-family description is a starting point for that assessment."
+      ]
+    }
+  ]
+}
