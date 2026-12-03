@@ -1,0 +1,43 @@
+{
+  "id": "signage-assembly-material-location-brief",
+  "title": "Signage Assembly: Define the Materials, Location and Handling",
+  "date": "2026-12-07T09:00:00+04:00",
+  "status": "draft",
+  "category": "Industry insight",
+  "excerpt": "A useful signage bonding brief connects the actual surfaces, intended location and assembly route before an adhesive system is assessed.",
+  "path": "/insights/signage-assembly-material-location-brief/",
+  "external": false,
+  "image": "/assets/articles/signage-assembly-material-location-brief.webp",
+  "imageAlt": "Blank aluminium, clear acrylic and charcoal panel samples on a pale grey work surface with a red panel behind",
+  "sourceProject": "napco adhesive Articles",
+  "body": [
+    {
+      "heading": "Identify the bond within the sign",
+      "paragraphs": [
+        "A sign can bring together a face panel, frame, trim and graphic elements. Identify the particular connection being discussed and show how those components meet. A general request for a signage adhesive leaves important parts of the assembly undefined.",
+        "Share a drawing or representative sample, including the size and position of the bonded area. Keep the adhesive discussion connected to the complete sign design and its agreed installation requirements."
+      ]
+    },
+    {
+      "heading": "Describe the actual bonding faces",
+      "paragraphs": [
+        "Aluminium, acrylic and composite panels are broad descriptions. Record the exact grades and the surface presented at each side of the bond. Paint, coatings, printing and protective films belong in that record because the adhesive meets a surface, not simply a material name.",
+        "Ask the technical team to confirm the preparation and compatibility requirements for the proposed combination. Keep sample references clear, and review changes in material or finish before carrying a previous assessment into another job."
+      ]
+    },
+    {
+      "heading": "Explain the intended location and handling",
+      "paragraphs": [
+        "State whether the sign will be indoors or outdoors and describe the conditions expected at its intended location. Include the planned cleaning and maintenance approach in the application discussion. Location is part of the brief rather than an assumption made from the appearance of the sign.",
+        "Describe the sequence from workshop assembly through transport and installation. Agree how the bonded components may be handled at each stage using the selected system’s documentation. Product selection and any installation design checks should address the actual application."
+      ]
+    },
+    {
+      "heading": "Agree how the assembly will be assessed",
+      "paragraphs": [
+        "Bring the drawings, material samples, surface details and production route into one shared record. Agree representative trials and acceptance criteria with the relevant technical specialists before repeating the construction. A neat visible finish alone does not establish that an assembly meets its requirements.",
+        "NAPCO’s industrial application coverage includes signage and graphics. Share the proposed sign construction, materials and location with NAPCO to begin a specific adhesive discussion. Confirm the system and its documented requirements for the complete application before production."
+      ]
+    }
+  ]
+}
