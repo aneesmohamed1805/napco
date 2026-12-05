@@ -1,0 +1,43 @@
+{
+  "id": "adhesive-delivery-storage-records",
+  "title": "Adhesive Deliveries: Keep Storage and Batch Records Connected",
+  "date": "2026-12-09T09:00:00+04:00",
+  "status": "draft",
+  "category": "Application insight",
+  "excerpt": "Connect the delivered adhesive, its batch information and current product documentation before it moves from stores into use.",
+  "path": "/insights/adhesive-delivery-storage-records/",
+  "external": false,
+  "image": "/assets/articles/adhesive-delivery-storage-records.webp",
+  "imageAlt": "Two sealed charcoal pails and a closed grey folder on a receiving bench with red shelving behind",
+  "sourceProject": "napco adhesive Articles",
+  "body": [
+    {
+      "heading": "Identify the delivered material",
+      "paragraphs": [
+        "A delivery begins a new material record. Match the container identification with the order and delivery documents, and retain the batch or lot reference exactly as supplied. Similar packaging is not enough to establish that two containers hold the same adhesive.",
+        "Keep the receipt date and the relevant product documents connected to that reference. A useful record lets the stores team and the production team refer to the same material without relying on memory or an informal description."
+      ]
+    },
+    {
+      "heading": "Read the requirements for that product",
+      "paragraphs": [
+        "Storage requirements belong to the specific product and its documentation. Check the current product data sheet, safety data sheet and container instructions before deciding where and how the delivery will be held. Ask the supplier to clarify any missing or conflicting information.",
+        "Do not transfer a storage temperature or shelf-life assumption from another adhesive family. Make the applicable instructions available to the people receiving and handling the material, and use the site’s approved procedures to put those requirements into practice."
+      ]
+    },
+    {
+      "heading": "Keep questions attached to the batch",
+      "paragraphs": [
+        "Record any uncertainty about container identification, dates or storage history against the affected batch. Refer the question to the responsible technical team with the product reference and available records, rather than deciding suitability from appearance alone.",
+        "A date printed on a container and the date it arrived answer different questions. Confirm the meaning of the supplied date information with the manufacturer. Do not create an assumed extension when the stated shelf life or use-by information needs clarification."
+      ]
+    },
+    {
+      "heading": "Carry the reference into use",
+      "paragraphs": [
+        "When material moves from stores to a trial or production job, retain its product and batch references in the job record. This connects later observations with the material actually used and gives a technical enquiry a more precise starting point.",
+        "NAPCO provides product data sheets and product guidance through its Resource Hub. Bring the product identification, batch reference and relevant storage or handling question when seeking clarification. Use the documentation for the particular material to guide the next decision."
+      ]
+    }
+  ]
+}
