@@ -1,0 +1,43 @@
+{
+  "id": "adhesive-troubleshooting-observation-record",
+  "title": "Adhesive Troubleshooting: Build a Clear Observation Record",
+  "date": "2026-12-11T09:00:00+04:00",
+  "status": "draft",
+  "category": "Application insight",
+  "excerpt": "An adhesive troubleshooting discussion starts with what happened, the actual materials and the process record before a cause or corrective action is proposed.",
+  "path": "/insights/adhesive-troubleshooting-observation-record/",
+  "external": false,
+  "image": "/assets/articles/adhesive-troubleshooting-observation-record.webp",
+  "imageAlt": "Overlapping metal sample plates, a charcoal material swatch and a closed grey notebook on an inspection bench with a red panel behind",
+  "sourceProject": "napco adhesive Articles",
+  "body": [
+    {
+      "heading": "Describe the observation before the explanation",
+      "paragraphs": [
+        "Begin with what was observed and when it became visible. Describe the affected part, its location in the assembly and the stage at which the issue was noticed. Keep a proposed explanation separate from the observation so the technical discussion can examine both.",
+        "Photographs can show the overall assembly and the area of concern. Link them to an identifiable sample and job record. Ask the relevant technical team how any samples should be retained and assessed rather than altering them before review."
+      ]
+    },
+    {
+      "heading": "Connect the materials and process",
+      "paragraphs": [
+        "Record the actual materials and finishes at the bonded interface, together with the adhesive identification and batch reference. A broad material name or adhesive family may leave important differences hidden. Include the product documentation used for the job.",
+        "Describe the application route and the recorded sequence of preparation, assembly and handling. Where information is missing, mark it as unknown. The aim is to give the reviewing team an accurate account rather than reconstructing a process from assumptions."
+      ]
+    },
+    {
+      "heading": "Make changes and comparisons traceable",
+      "paragraphs": [
+        "Explain whether the observation concerns one sample, one job or a wider set of assemblies. Identify any known changes in material, finish, equipment or handling between the work being compared. Keep these facts linked to their dates and sample references.",
+        "A comparison with an earlier acceptable result is useful only when its context is understood. Share the relevant records with the technical specialists. Do not treat a similar appearance as proof that two assemblies were made or used under the same conditions."
+      ]
+    },
+    {
+      "heading": "Agree the review before making a change",
+      "paragraphs": [
+        "Process, material and end-use factors can all belong in an adhesive investigation. Agree the next assessment with the appropriate technical specialists and keep a record of its purpose and observations. A photograph or a single visible symptom does not establish the cause.",
+        "Bring the observation record, representative samples and current product documentation to NAPCO for an application-specific discussion. Confirm any proposed change and its assessment before returning to routine production. Keep the reviewed record available so the outcome remains connected to the original question."
+      ]
+    }
+  ]
+}
