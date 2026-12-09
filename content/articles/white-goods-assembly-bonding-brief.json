@@ -1,0 +1,43 @@
+{
+  "id": "white-goods-assembly-bonding-brief",
+  "title": "White Goods Assembly: Describe Each Bonding Task",
+  "date": "2026-12-13T09:00:00+04:00",
+  "status": "draft",
+  "category": "Application insight",
+  "excerpt": "A useful appliance bonding brief connects each component with its actual surfaces, assembly sequence and intended service conditions.",
+  "path": "/insights/white-goods-assembly-bonding-brief/",
+  "external": false,
+  "image": "/assets/articles/white-goods-assembly-bonding-brief.webp",
+  "imageAlt": "White enamel appliance panel, satin metal trim and a charcoal foam pad on a grey workbench with a red panel behind",
+  "sourceProject": "napco adhesive Articles",
+  "body": [
+    {
+      "heading": "Name the component and its purpose",
+      "paragraphs": [
+        "An appliance contains several different joining tasks. Attaching a decorative trim, locating a foam pad and joining a panel to a supporting part each starts with a different brief. Identify the particular component and describe what the connection is expected to do.",
+        "Keep appearance, positioning and any sealing requirement explicit. A photograph or drawing of the intended assembly helps the technical discussion stay focused on that connection rather than treating the whole appliance as one bonding application."
+      ]
+    },
+    {
+      "heading": "Identify the actual bonding faces",
+      "paragraphs": [
+        "Record the material on each side of the joint, including its grade and surface finish where known. Coated metal, glass, plastic and foam should be described as supplied to the assembly line. A general material name can leave an important finish or coating unspecified.",
+        "Provide representative components or samples when arranging an assessment. Record any change in the material or finish so that the team can decide whether the earlier assessment still represents the proposed assembly."
+      ]
+    },
+    {
+      "heading": "Describe assembly and service separately",
+      "paragraphs": [
+        "Explain the assembly sequence, access to the joint and the point at which the part must be handled. These production questions belong alongside the material description. Agree the product-specific application requirements with the technical team using the current documentation.",
+        "Then describe the conditions expected at that component during use, including relevant exposure to moisture, cleaning, temperature changes or movement. Specify which conditions apply to the particular location; the outside trim and an internal component may have different requirements."
+      ]
+    },
+    {
+      "heading": "Agree a representative review",
+      "paragraphs": [
+        "Bring the component brief, actual materials and intended process together before selecting an adhesive or sealant. Agree what the assessment needs to establish and how the results will be recorded. A result from one connection does not establish suitability for every other joint in an appliance.",
+        "NAPCO covers home and commercial appliance assembly within its White Goods application area. Start the discussion with the particular bonding task and its requirements, then use product-specific documentation and an agreed assessment to guide the next decision."
+      ]
+    }
+  ]
+}
