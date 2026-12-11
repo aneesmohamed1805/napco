@@ -1,0 +1,43 @@
+{
+  "id": "surface-finish-change-bonding-review",
+  "title": "When a Surface Finish Changes: Review the Bonding Brief",
+  "date": "2026-12-15T09:00:00+04:00",
+  "status": "draft",
+  "category": "Application insight",
+  "excerpt": "A new paint, coating or finish deserves a fresh look at the bonded interface and the records behind the assembly.",
+  "path": "/insights/surface-finish-change-bonding-review/",
+  "external": false,
+  "image": "/assets/articles/surface-finish-change-bonding-review.webp",
+  "imageAlt": "Separate satin silver, matte charcoal and white finished metal panels on a grey workbench with a red panel behind",
+  "sourceProject": "napco adhesive Articles",
+  "body": [
+    {
+      "heading": "Identify the surface that will meet the adhesive",
+      "paragraphs": [
+        "A component drawing may still describe the same metal after its finish has changed. The adhesive, however, meets the surface presented at the joint. Record whether that surface is bare, painted, coated or otherwise treated, and identify the finish as precisely as the available documentation allows.",
+        "A colour name alone does not describe the coating system. Ask the component supplier for the relevant finish reference and retain representative parts. Keep the information connected to the component revision so the bonding discussion concerns the material that production will actually receive."
+      ]
+    },
+    {
+      "heading": "Make the proposed change visible",
+      "paragraphs": [
+        "Compare the earlier and proposed finish in the assembly record. Identify which bonded areas are affected, when the change is intended to enter production and whether different versions may be present at the same time. Mark unknown information rather than treating an unchanged part number as evidence of an unchanged surface.",
+        "Include any changes to handling, protective films or the documented preparation route in that comparison. These details give the responsible technical team a clearer starting point for deciding what needs to be reviewed."
+      ]
+    },
+    {
+      "heading": "Review the complete connection",
+      "paragraphs": [
+        "A bonded assembly includes the adhesive and the surfaces around it. Where a coating lies between the adhesive and the underlying material, include that coating in the review. Appearance alone cannot establish how the revised connection will behave.",
+        "Agree an assessment using representative materials and the intended application conditions with the relevant specialists. Follow current product documentation and approved site procedures. Do not transfer a preparation method from a different finish or adopt a chemical treatment from a generic example."
+      ]
+    },
+    {
+      "heading": "Connect the decision to the revised part",
+      "paragraphs": [
+        "Keep the reviewed finish reference, sample identification and assessment outcome together. Record the agreed scope of the decision, including any questions that remain open, before incorporating the revised component into routine work.",
+        "NAPCO provides product data sheets and guidance through its Resource Hub. Bring the adhesive reference, component information and proposed finish change to the application discussion. A clear revision record helps keep later orders and technical questions connected to the materials that were assessed."
+      ]
+    }
+  ]
+}
