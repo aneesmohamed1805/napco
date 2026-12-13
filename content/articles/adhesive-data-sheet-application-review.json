@@ -1,0 +1,43 @@
+{
+  "id": "adhesive-data-sheet-application-review",
+  "title": "Using Adhesive Data Sheets: Keep the Application in View",
+  "date": "2026-12-17T09:00:00+04:00",
+  "status": "draft",
+  "category": "Application insight",
+  "excerpt": "Read an adhesive data sheet alongside the actual materials, assembly process and intended use so that the technical discussion has a clear context.",
+  "path": "/insights/adhesive-data-sheet-application-review/",
+  "external": false,
+  "image": "/assets/articles/adhesive-data-sheet-application-review.webp",
+  "imageAlt": "Open grey document folder with blank white sheets beside satin metal and charcoal material samples on a grey workbench with a red panel behind",
+  "sourceProject": "napco adhesive Articles",
+  "body": [
+    {
+      "heading": "Start with the document and the task",
+      "paragraphs": [
+        "A useful data-sheet review begins with the exact product identification and the document being used. Keep its issue or revision reference with the application record, where provided. Ask for clarification when the product name or document version does not match the proposed supply.",
+        "Describe the connection being considered at the same time. Include the actual materials, finishes and purpose of the joint. This gives the technical team a defined task against which to discuss the information in the sheet."
+      ]
+    },
+    {
+      "heading": "Read values with their test context",
+      "paragraphs": [
+        "A reported property belongs with its stated test method and conditions. Look for the materials, preparation and conditions associated with a result rather than carrying a number into a different assembly without review. Identify any missing context as a question for the supplier.",
+        "When comparing candidate materials, check whether the reported results describe comparable tests. Different joints or test conditions can answer different questions. Keep the source document attached to the comparison so that the basis of the discussion remains visible."
+      ]
+    },
+    {
+      "heading": "Connect the sheet to production and use",
+      "paragraphs": [
+        "Review application information against the planned assembly sequence, available access and handling stages. Ask how the stated product characteristics relate to the actual process. Confirm product-specific directions with the technical team before turning them into a work instruction.",
+        "Bring the intended service conditions into the same discussion. Explain the relevant temperature, moisture, movement or other exposure at the joint. Data from a laboratory comparison helps inform selection; the proposed design still needs an agreed application assessment."
+      ]
+    },
+    {
+      "heading": "Keep the decision traceable",
+      "paragraphs": [
+        "Record the questions raised, the guidance received and the assessment agreed for the representative assembly. Keep observations linked to the product and document reviewed. Revisit that record when a material, finish, process or requirement changes.",
+        "NAPCO provides Product Data Sheets with application information and technical data. Bring the relevant sheet and your application brief to the technical discussion so the next decision is connected to the actual joining task."
+      ]
+    }
+  ]
+}
