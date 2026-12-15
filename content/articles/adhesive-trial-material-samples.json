@@ -1,0 +1,43 @@
+{
+  "id": "adhesive-trial-material-samples",
+  "title": "Adhesive Trials: Keep Material Samples Connected to the Assembly",
+  "date": "2026-12-19T09:00:00+04:00",
+  "status": "draft",
+  "category": "Application insight",
+  "excerpt": "Keep sample identity, material details and assembly requirements together so an adhesive trial answers a defined application question.",
+  "path": "/insights/adhesive-trial-material-samples/",
+  "external": false,
+  "image": "/assets/articles/adhesive-trial-material-samples.webp",
+  "imageAlt": "Grey compartment tray holding separate satin metal, white polymer and charcoal rubber samples with another metal sample on a grey bench and a red background",
+  "sourceProject": "napco adhesive Articles",
+  "body": [
+    {
+      "heading": "Define the question before selecting samples",
+      "paragraphs": [
+        "An adhesive trial starts with a question about a particular assembly. Describe what the joint needs to do and which decision the assessment should inform. A comparison between candidate materials and a review of a changed component may need different evidence.",
+        "Agree the scope of the assessment with the relevant technical team before gathering samples. Keep that scope with the application brief so everyone understands what the observations will address and which questions remain open."
+      ]
+    },
+    {
+      "heading": "Identify what each sample represents",
+      "paragraphs": [
+        "Record the material grade, surface finish and component revision associated with each sample, where available. Similar appearance does not establish that two materials have the same bonding characteristics. Flag missing information instead of filling the gap with an assumption.",
+        "Give each sample a reference that connects it to the supplied information. Retain supplier details and the relevant production or batch reference when available. Keep samples from different sources distinguishable throughout the assessment."
+      ]
+    },
+    {
+      "heading": "Keep the assembly context alongside the materials",
+      "paragraphs": [
+        "A material piece carries only part of the application story. Explain where it sits in the assembly, what it joins to and the intended service conditions. Include the planned production sequence and any relevant handling stages in the discussion.",
+        "Agree the sample form, quantity and handling requirements with the team conducting the assessment. Follow the applicable product documentation and agreed evaluation plan. Record any difference between the samples supplied and the proposed production components."
+      ]
+    },
+    {
+      "heading": "Connect observations to the next decision",
+      "paragraphs": [
+        "Keep observations linked to the sample references, materials and assessment conditions. Review what the findings support within the agreed scope. A result from one sample arrangement does not automatically establish suitability for a different assembly or service environment.",
+        "NAPCO provides Product Data Sheets containing application information and technical data. Bring the relevant documentation, sample record and application brief together when discussing the next step, including any further assessment needed for the intended assembly."
+      ]
+    }
+  ]
+}
