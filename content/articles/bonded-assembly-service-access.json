@@ -1,0 +1,43 @@
+{
+  "id": "bonded-assembly-service-access",
+  "title": "Bonded Assemblies: Plan Service Access Before Selection",
+  "date": "2026-12-21T09:00:00+04:00",
+  "status": "draft",
+  "category": "Application insight",
+  "excerpt": "Bring access, component replacement and the intended service plan into the bonding discussion before the assembly design and adhesive choice are settled.",
+  "path": "/insights/bonded-assembly-service-access/",
+  "external": false,
+  "image": "/assets/articles/bonded-assembly-service-access.webp",
+  "imageAlt": "Open empty charcoal metal enclosure with a separate satin silver cover panel on a grey workbench and a red panel behind",
+  "sourceProject": "napco adhesive Articles",
+  "body": [
+    {
+      "heading": "Describe what may need attention later",
+      "paragraphs": [
+        "A bonding brief should describe the assembly during manufacture and during its intended service. Identify any component that may need inspection or replacement, and explain which surrounding parts are expected to remain in place. This gives the design discussion a clear view of the required access.",
+        "Keep production rework and later servicing as separate requirements. Correcting an assembly before delivery can present a different task from opening equipment after use. State which situation the design team needs to assess."
+      ]
+    },
+    {
+      "heading": "Make the access path visible",
+      "paragraphs": [
+        "Show how the relevant area sits within the complete assembly. Photographs, drawings or a representative model can help explain the space available around a joint and the parts that obstruct it. Discuss access while the joint design can still be reviewed.",
+        "Consider the appearance and function expected after any agreed intervention. Record which components may be replaced and which must be retained. Ask the responsible engineering team to assess these requirements alongside the joint's normal loading and service environment."
+      ]
+    },
+    {
+      "heading": "Ask about the complete joining approach",
+      "paragraphs": [
+        "Adhesive selection and joint design need to be considered together. Raise any requirement for disassembly or component replacement before the joining approach is agreed. A requirement to open the assembly later needs its own assessment.",
+        "Confirm any proposed service or rework method with the responsible technical team and the relevant product guidance. Do not assume that information about one adhesive or assembly applies to another. Keep the discussion specific to the actual materials, finishes and construction."
+      ]
+    },
+    {
+      "heading": "Carry the service plan into the decision",
+      "paragraphs": [
+        "Include the agreed access requirements in the application record and in the scope of any representative assessment. Record unresolved questions before the design is released. Revisit the decision when the assembly geometry, materials or service plan changes.",
+        "NAPCO provides Product Data Sheets with application information and technical data. Bring those documents together with the assembly and service brief so the technical discussion considers both the joining task and the access the finished design may require."
+      ]
+    }
+  ]
+}
