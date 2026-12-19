@@ -1,0 +1,43 @@
+{
+  "id": "bonded-assembly-transport-handling",
+  "title": "Bonded Assemblies: Include Transport and Handling in the Brief",
+  "date": "2026-12-23T09:00:00+04:00",
+  "status": "draft",
+  "category": "Application insight",
+  "excerpt": "Describe how an assembly moves between production and use so the bonding discussion includes handling stages, transport conditions and handover requirements.",
+  "path": "/insights/bonded-assembly-transport-handling/",
+  "external": false,
+  "image": "/assets/articles/bonded-assembly-transport-handling.webp",
+  "imageAlt": "Satin silver panel assembly resting in a grey transport tray with charcoal foam supports on a grey workbench against a red background",
+  "sourceProject": "napco adhesive Articles",
+  "body": [
+    {
+      "heading": "Describe the journey of the assembly",
+      "paragraphs": [
+        "A bonding brief should explain what happens after the parts are joined. Map the stages between assembly, internal movement, packing, delivery and installation. A finished item may encounter different handling arrangements before it reaches its intended position.",
+        "Record who is responsible at each stage and which details still need confirmation. Keep the route specific to the actual assembly instead of assuming that a familiar delivery method answers every handling question."
+      ]
+    },
+    {
+      "heading": "Explain the changing conditions at the joint",
+      "paragraphs": [
+        "Show how the assembly is supported and oriented as it moves. Identify expected loads, movement and environmental exposure for discussion with the relevant technical team. The way a joint is loaded belongs alongside the materials and geometry in an application assessment.",
+        "Distinguish confirmed requirements from estimates. Include relevant drawings and component information, and ask which conditions should be represented in the evaluation. A description of the route is a starting point for assessment, not evidence that a particular bond is suitable."
+      ]
+    },
+    {
+      "heading": "Agree when handling can begin",
+      "paragraphs": [
+        "Review the planned production sequence against the applicable product documentation. Ask the technical team to clarify when the assembly may be moved, packed or put into service under the proposed conditions. Keep those stages distinct in the process record.",
+        "Do not substitute a generic waiting period for product-specific guidance. Bring any change in process, support arrangement or delivery plan back into the discussion before carrying an earlier decision forward."
+      ]
+    },
+    {
+      "heading": "Keep the handover connected to the assessment",
+      "paragraphs": [
+        "Document the agreed handling requirements and the people responsible for communicating them. Keep the assessment record linked to the assembly revision and intended route. Review unexpected handling events against that record before deciding the next action.",
+        "NAPCO provides Product Data Sheets with application information and technical data. Bring the relevant sheet, assembly brief and transport requirements together when discussing the joining task and any further evaluation needed."
+      ]
+    }
+  ]
+}
