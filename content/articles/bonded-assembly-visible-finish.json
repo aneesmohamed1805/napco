@@ -1,0 +1,43 @@
+{
+  "id": "bonded-assembly-visible-finish",
+  "title": "Bonded Assemblies: Define the Visible Finish in the Brief",
+  "date": "2026-12-25T09:00:00+04:00",
+  "status": "draft",
+  "category": "Application insight",
+  "excerpt": "Describe the visible faces, edges and agreed appearance expectations alongside the materials and joint requirements before selecting a joining approach.",
+  "path": "/insights/bonded-assembly-visible-finish/",
+  "external": false,
+  "image": "/assets/articles/bonded-assembly-visible-finish.webp",
+  "imageAlt": "Satin silver rectangular panel with a narrow charcoal edge strip on a pale grey workbench and a red panel behind",
+  "sourceProject": "napco adhesive Articles",
+  "body": [
+    {
+      "heading": "Identify the surfaces people will see",
+      "paragraphs": [
+        "The intended appearance of a finished assembly belongs in the bonding brief. Identify which faces and edges remain visible after installation and which areas are concealed. Describe the viewing context so the design discussion has a shared understanding of the finished item.",
+        "Keep appearance requirements alongside the joint's function and service conditions. A visually acceptable detail still needs the appropriate technical assessment for its intended use. Agreement on appearance does not establish bond performance."
+      ]
+    },
+    {
+      "heading": "Use a clear appearance reference",
+      "paragraphs": [
+        "A drawing, photograph or agreed physical reference can help explain the expected relationship between adjoining parts. Identify the relevant materials and finishes, and state which revision the reference represents. Flag any difference between the reference and the proposed production assembly.",
+        "Record who needs to review the visible result and which questions remain unresolved. Use the reference to support a discussion of expectations, without treating an attractive sample as evidence that the complete assembly has been qualified."
+      ]
+    },
+    {
+      "heading": "Discuss the joint and finish together",
+      "paragraphs": [
+        "Bring the visible detail into the joint-design discussion before the joining approach is settled. Ask the responsible technical team to consider the appearance requirement alongside the materials, geometry, manufacturing route and intended service environment.",
+        "Confirm any proposed finishing or cleaning stage against the relevant product guidance and the agreed process. Avoid assuming that a method used on one surface or assembly will be appropriate for another. Record the actual finish being considered."
+      ]
+    },
+    {
+      "heading": "Keep the decision with the application record",
+      "paragraphs": [
+        "Retain the agreed appearance reference with the application brief and the scope of any representative assessment. Review the decision when a visible material, finish or assembly detail changes. Keep open questions visible until the responsible team has resolved them.",
+        "NAPCO provides Product Data Sheets with application information and technical data. Bring those documents together with the assembly requirements and appearance reference when discussing the joining task."
+      ]
+    }
+  ]
+}
