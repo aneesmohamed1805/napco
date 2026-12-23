@@ -1,0 +1,43 @@
+{
+  "id": "bonded-assembly-joint-movement",
+  "title": "Bonded Assemblies: Describe Movement at the Joint",
+  "date": "2026-12-27T09:00:00+04:00",
+  "status": "draft",
+  "category": "Application insight",
+  "excerpt": "Describe how adjoining parts may move, flex or change position so the joint assessment starts with the actual assembly and its intended use.",
+  "path": "/insights/bonded-assembly-joint-movement/",
+  "external": false,
+  "image": "/assets/articles/bonded-assembly-joint-movement.webp",
+  "imageAlt": "Adjacent satin silver and matte charcoal panels with slightly offset edges on a pale grey workbench and a red background",
+  "sourceProject": "napco adhesive Articles",
+  "body": [
+    {
+      "heading": "Describe the relationship between the parts",
+      "paragraphs": [
+        "A bonding brief should explain how adjoining parts are expected to behave together. Identify the materials, their geometry and the way the complete assembly is supported. Include any expected movement or flexing in the description before a joining approach is selected.",
+        "Keep the discussion tied to the actual construction. A photograph or drawing can help show the joint's position, while the responsible engineering team defines the conditions that need assessment. A familiar-looking joint is not enough to establish suitability."
+      ]
+    },
+    {
+      "heading": "Distinguish movement from the load description",
+      "paragraphs": [
+        "Explain whether the parts are expected to change position during manufacture, installation or use. Record the direction and nature of that movement where these are known. Keep confirmed requirements separate from assumptions and unresolved questions.",
+        "Joint orientation and the stiffness of the adjoining materials influence how a bond is loaded. Bring the movement description into the same technical discussion as the expected loads and service environment. Avoid reducing the application to a single strength figure."
+      ]
+    },
+    {
+      "heading": "Bring the complete detail to the assessment",
+      "paragraphs": [
+        "Provide the relevant drawings, material finishes and assembly revision when discussing the joint. Identify nearby features that may affect how the parts are supported or constrained. Ask the technical team which details a representative assessment needs to include.",
+        "Do not assume that changing an adhesive alone resolves a movement requirement. The joining material and joint design need consideration together. Any proposed change should be reviewed against the actual application and the relevant product guidance."
+      ]
+    },
+    {
+      "heading": "Retain the agreed requirements",
+      "paragraphs": [
+        "Keep the movement description and open questions with the application record. Record the basis of the decision and the scope of any representative assessment. Review that decision when the materials, geometry, supports or intended use change.",
+        "NAPCO provides Product Data Sheets with application information and technical data. Bring the relevant documents together with the assembly requirements when discussing the joining task and any further evaluation needed."
+      ]
+    }
+  ]
+}
